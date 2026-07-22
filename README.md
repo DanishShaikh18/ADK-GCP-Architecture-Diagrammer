@@ -46,14 +46,14 @@ ADK-GCP-Architecture-Diagrammer/
 ├── README.md                    # This file
 │
 ├── agent/                       # everything ADK — deploys to Agent Engine
-│   ├── graph.py            # the WorkflowAgent: 3 nodes + conditional edge
+│   ├── graph.py                 # the WorkflowAgent: 3 nodes + conditional edge
 │   ├── architect_agent.py       # Architect Agent logic
 │   ├── codegen_agent.py         # Code-Gen Agent logic
-│   ├── prompts.py           # system prompts for both agents (easy tuning)
+│   ├── prompts.py                  # system prompts for both agents (easy tuning)
 │   └── requirements.txt
 │
-├── render_tool/                 # the one thing that deploys to Cloud Run, not Agent Engine
-│   ├── render_server.py         # takes Mermaid text, runs headless Chrome, returns PNG
+├── render_tool/                # the one thing that deploys to Cloud Run, not Agent Engine
+│   ├── render_server.py        # takes Mermaid text, runs headless Chrome, returns PNG
 │   ├── Dockerfile
 │   └── requirements.txt
 │
